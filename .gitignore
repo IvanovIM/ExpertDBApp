@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Local databases and generated files
+*.db
+*.bd
+*.sqlite
+*.sqlite3
+*.txt
+*.docx
+
+# Keep demo educational database
+!databases/
+!databases/mydb.db
+
+# Keep application help document
+!Otchet CYBD.docx
+
+# OS
+.DS_Store
+Thumbs.db
